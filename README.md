@@ -54,7 +54,7 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="36" title="GitHub"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="36" title="Docker"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="36" title="Linux"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="36" title="AWS"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="36" title="AWS"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="36" title="Azure"/>
 </p>
 
@@ -97,8 +97,7 @@
 <p>A full-stack healthcare management web platform with secure, role-based access for clinic staff and patients.</p>
 
 <ul>
-<li>ASP.NET Core REST API backend</li>
-<li>React frontend application</li>
+<li>ASP.NET Core REST API with a React frontend</li>
 <li>JWT authentication with role-based access control</li>
 <li>PostgreSQL database</li>
 <li>Docker containers, deployed to AWS via a GitHub Actions CI/CD pipeline</li>
@@ -109,7 +108,7 @@
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgNTggMTIyIDU2Ij48cGF0aCBmaWxsPSIjZjkwIiBkPSJNMTE4IDczLjM0OGMtNC40MzIuMDYzLTkuNjY0IDEuMDUyLTEzLjYyMSAzLjgzMi0xLjIyMy44ODMtMS4wMTIgMi4wNjIuMzM2IDEuODk0IDQuNTA4LS41NDcgMTQuNDQtMS43MjYgMTYuMjEuNTQ3IDEuNzcgMi4yMy0xLjk3NiAxMS42Mi0zLjY2MyAxNS43OS0uNTA0IDEuMjYuNTkgMS43NjkgMS43MjYuOCA3LjQxLTYuMjMxIDkuMzQ4LTE5LjI0MiA3LjgzMi0yMS4xMzctLjc1Ny0uOTI1LTQuMzg4LTEuNzktOC44Mi0xLjcyNnpNMS42MyA3NS44NTljLS45MjcuMTE2LTEuMzQ3IDEuMjM2LS4zNjggMi4xMjEgMTYuNTA4IDE0LjkwMiAzOC4zNTkgMjMuODcyIDYyLjYxMyAyMy44NzIgMTcuMzA1IDAgMzcuNDMtNS40MyA1MS4yODEtMTUuNjYgMi4yNzMtMS42ODguMjk3LTQuMjU0LTIuMDItMy4yMDQtMTUuNTM0IDYuNTctMzIuNDIxIDkuNzctNDcuNzg4IDkuNzctMjIuNzc4IDAtNDQuOC02LjI3My02Mi42NTMtMTYuNjMzLS4zOS0uMjMxLS43NTUtLjMwNC0xLjA2NC0uMjY2eiIvPjwvc3ZnPg%3D%3D"/>
 </p>
 
 </td>
@@ -119,23 +118,25 @@
 
 <td width="50%" valign="top">
 
-<h3>🌌 Galaxy Website</h3>
+<h3>🥚 QuailNest — Product Website</h3>
 
-<p><em>Python · Flask · HTML/CSS · JavaScript</em></p>
+<p><em>React · Vite · Three.js</em></p>
 
-<p>A full-stack informational web application about galaxies, with a Flask backend and an interactive, responsive interface.</p>
+<p>A branded product website for a Lebanese quail egg company, where visitors explore the products and place orders.</p>
 
 <ul>
-<li>Built the backend routes and application logic in Flask</li>
-<li>Structured the site's content and page architecture</li>
-<li>Designed a responsive frontend with HTML, CSS and JavaScript</li>
+<li>Built the storefront with React and Vite</li>
+<li>Created an interactive 3D product jar with Three.js</li>
+<li>Developed the shop with product details and a cart</li>
+<li>Added English and Arabic language support</li>
 </ul>
 
+<p>🔗 <a href="https://quail-nest.vercel.app">quail-nest.vercel.app</a></p>
+
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"/>
 </p>
 
 </td>
@@ -151,6 +152,7 @@
 <ul>
 <li>Built the Android app in Java with Android Studio</li>
 <li>Designed screens for browsing destinations</li>
+<li>Added details on landmarks, locations and attractions</li>
 <li>Connected Firebase Firestore for real-time data storage and retrieval</li>
 </ul>
 
@@ -158,6 +160,59 @@
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/>
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+</p>
+
+</td>
+
+</tr>
+<tr>
+
+<td width="50%" valign="top">
+
+<h3>💻 WZ Techno — Software Company Website</h3>
+
+<p><em>React · GSAP · Three.js</em></p>
+
+<p>A company website for WZ Techno, a Lebanese software company offering web, mobile, SEO and AI solutions.</p>
+
+<ul>
+<li>Built the multi-page website with React</li>
+<li>Created scroll and 3D animations with GSAP and Three.js</li>
+<li>Designed pages for services, projects, team and blog</li>
+<li>Added a contact page for new project requests</li>
+</ul>
+
+<p>🔗 <a href="https://wz-techno.vercel.app">wz-techno.vercel.app</a></p>
+
+<p>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=gsap&logoColor=black"/>
+<img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"/>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>🚗 Samco — Automotive Company Website</h3>
+
+<p><em>React · JavaScript · Vercel</em></p>
+
+<p>A company website for Samco, an African automotive company in Côte d'Ivoire specializing in multi-brand car parts.</p>
+
+<ul>
+<li>Built the responsive website with React</li>
+<li>Created pages for car brands and spare parts</li>
+<li>Added French and English language support</li>
+<li>Connected part requests directly to WhatsApp</li>
+</ul>
+
+<p>🔗 <a href="https://samco-ashen.vercel.app/">samco-ashen.vercel.app</a></p>
+
+<p>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
 </p>
 
 </td>
